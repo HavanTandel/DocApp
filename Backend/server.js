@@ -10,7 +10,7 @@ import mongoose from "mongoose";
 import path from "path";
 // App setup
 const app = express();
-const port = process.env.PORT || 4000;
+const port = process.env.PORT || 5000;
 
 // Connect to MongoDB
 connectDB();
